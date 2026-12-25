@@ -20,7 +20,7 @@ npm i durable-auth
 Anyone can create an account with Face ID, Touch ID, Windows Hello or a
 security key: no password, and no username to sign in, because the passkey says who
 they are. An optional recovery email gets them back in after losing every device.
-It runs in production behind [Rampset](https://liftlog.zackdesign.biz), an
+It runs in production behind [Rampset](https://rampset.app), an
 offline-first barbell app, and pairs with
 [durable-sync](https://github.com/isaacrowntree/durable-sync).
 
@@ -256,7 +256,7 @@ durable-auth is one of three open-source pieces that fit together:
 
 - **[Rampset](https://isaacrowntree.github.io/rampset/)** — the offline-first
   barbell app it was extracted from, running it in production.
-  [Try it](https://liftlog.zackdesign.biz).
+  [Try it](https://rampset.app).
 - **[durable-sync](https://isaacrowntree.com/durable-sync/)** — offline-first
   sync in a Durable Object per user. Key its journal by the account id
   `auth.session(req)` returns.

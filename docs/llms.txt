@@ -94,4 +94,4 @@ Step-up: a session whose `verifiedAt` is older than `reauthWindowMs` gets `403 {
 - npm: https://www.npmjs.com/package/durable-auth
 - Write-up: https://zackdesign.biz/durable-auth/
 - Sibling library, offline-first sync: https://isaacrowntree.com/durable-sync/
-- In production: Rampset, https://liftlog.zackdesign.biz
+- In production: Rampset, https://rampset.app
